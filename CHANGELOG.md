@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.13.0](https://github.com/michchan/eslint-config/compare/v1.12.0...v1.13.0) (2026-12-21)
+
+
+### Features
+
+* allow type imports, no space before named function parens, max-len 120 ([3b8a768](https://github.com/michchan/eslint-config/commit/3b8a768fad1af6097f3ed193799b50a22dd197e0))
+
+
+### Bug Fixes
+
+* drop npm and yarn engines so npm projects can install the package ([#2](https://github.com/michchan/eslint-config/pull/2))
+
 ## [1.12.0](https://github.com/michchan/eslint-config/compare/v1.11.0...v1.12.0) (2022-08-25)
 
 
