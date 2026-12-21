@@ -9,6 +9,11 @@ All notable changes to this project will be documented in this file. See [standa
 
 * allow type imports, no space before named function parens, max-len 120 ([3b8a768](https://github.com/michchan/eslint-config/commit/3b8a768fad1af6097f3ed193799b50a22dd197e0))
 
+
+### Bug Fixes
+
+* drop npm and yarn engines so npm projects can install the package ([453ed58](https://github.com/michchan/eslint-config/commit/453ed58f2c2bde0caea293cd2714b89451bf3903))
+
 ## [1.12.0](https://github.com/michchan/eslint-config/compare/v1.11.0...v1.12.0) (2022-08-25)
 
 
