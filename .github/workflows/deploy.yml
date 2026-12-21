@@ -1,4 +1,4 @@
-# Publish to npm when a v* tag is pushed (GitHub release).
+# Publish to npm when a v* tag is pushed (GitHub release), or by hand.
 # Uses npm trusted publishing (OIDC): no NPM_TOKEN secret. Link this repo + workflow
 # once on npmjs.com › package settings › Trusted publisher.
 name: CD
@@ -7,6 +7,8 @@ on:
   push:
     tags:
       - v*
+  # Manual run (Actions › CD › Run workflow) to publish the version in package.json
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -28,8 +30,9 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
+          # No registry-url: it writes an .npmrc with ${NODE_AUTH_TOKEN}, which
+          # yarn 1 can't read when unset. npm uses the public registry by default.
           node-version: '24.x'
-          registry-url: 'https://registry.npmjs.org'
 
       - run: yarn install --frozen-lockfile --ignore-scripts
 
