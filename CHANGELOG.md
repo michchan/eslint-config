@@ -12,7 +12,7 @@ All notable changes to this project will be documented in this file. See [standa
 
 ### Bug Fixes
 
-* drop npm and yarn engines so npm projects can install the package ([453ed58](https://github.com/michchan/eslint-config/commit/453ed58f2c2bde0caea293cd2714b89451bf3903))
+* drop npm and yarn engines so npm projects can install the package ([#2](https://github.com/michchan/eslint-config/pull/2))
 
 ## [1.12.0](https://github.com/michchan/eslint-config/compare/v1.11.0...v1.12.0) (2022-08-25)
 
