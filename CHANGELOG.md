@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [1.14.0](https://github.com/michchan/eslint-config/compare/v1.13.0...v1.14.0) (2026-12-25)
+
+
+### Features
+
+* order imports in three groups, sorted alphabetically ([3e8f7af](https://github.com/michchan/eslint-config/commit/3e8f7afa73262edb012bda76728ae235c70c6927))
+
 ## [1.13.0](https://github.com/michchan/eslint-config/compare/v1.12.0...v1.13.0) (2026-12-21)
 
 
